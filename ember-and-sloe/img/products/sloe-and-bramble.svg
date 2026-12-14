@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#d9c7b0"/><stop offset=".5" stop-color="#fff8ee"/><stop offset="1" stop-color="#cdb79c"/></linearGradient><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf2"/><stop offset="1" stop-color="#efe4d4"/></linearGradient><radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="600" fill="#E7D3E6"/><circle cx="470" cy="120" r="150" fill="#4A2A4F" opacity=".12"/><circle cx="90" cy="520" r="120" fill="#4A2A4F" opacity=".10"/>
+<ellipse cx="300" cy="505" rx="150" ry="22" fill="url(#sh)"/>
+<rect x="175" y="195" width="250" height="305" rx="26" fill="url(#g)" opacity=".55"/>
+<rect x="187" y="232" width="226" height="258" rx="18" fill="url(#w)"/>
+<rect x="187" y="232" width="226" height="16" rx="8" fill="#f6ecdd"/>
+<path d="M300 236v-30" stroke="#3a2a20" stroke-width="5" stroke-linecap="round"/>
+<rect x="168" y="180" width="264" height="30" rx="10" fill="#2F1A33"/>
+<rect x="168" y="180" width="264" height="8" rx="4" fill="#fff" opacity=".18"/>
+<rect x="205" y="300" width="190" height="150" rx="6" fill="#4A2A4F"/>
+<rect x="213" y="308" width="174" height="134" rx="3" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="300" y="342" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="4" fill="#fff" opacity=".9">EMBER &amp; SLOE</text>
+<line x1="262" y1="356" x2="338" y2="356" stroke="#fff" stroke-opacity=".5"/>
+<text x="300" y="390" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="18" fill="#fff">Sloe &amp; Bramble</text>
+<text x="300" y="424" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" letter-spacing="3" fill="#fff" opacity=".8">SOY WAX · 220G</text>
+<rect x="196" y="240" width="14" height="230" rx="7" fill="#fff" opacity=".35"/></svg>
